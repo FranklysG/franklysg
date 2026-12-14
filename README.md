@@ -17,7 +17,7 @@ I'm 28, a full-stack developer from Brazil 🇧🇷. I started coding at 14 and 
 - **[Rabisco](https://rabisco.app)**: online booking and schedule app for service providers (iOS and Android)
 - **[Listinha](https://listinha.top)**: shopping list with automatic totals and real-time sharing
 - **[bondjuros markets](https://mercados.bondjuros.com)**: B3 stock radar with daily prices, dividends and the Barsi method
-- **[bondjuros](https://bondjuros.com)**: fixed-income simulator and investment wallet, with income tax and IOF
+- **[bondjuros](https://bondjuros.com)**: investment wallet with targets, contributions, rebalancing and the interest each holding earns
 - **[onne.in](https://onne.in)**: collaborative browser pool for the Bitcoin Puzzle #71
 
 ### Stack
