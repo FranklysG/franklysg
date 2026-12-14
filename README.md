@@ -1,8 +1,10 @@
-<img align="right" src="./assets/illustration.png" width="260"/>
-
 # Hey 👋 I'm Franklys
 
+<img align="right" src="./assets/illustration.png" width="240"/>
+
 I'm 28, a full-stack developer from Brazil 🇧🇷. I started coding at 14 and have been doing it professionally since 18. I build and ship my own products end to end: web, mobile apps and the APIs behind them, with TypeScript, React, Next.js, React Native and Laravel.
+
+<br clear="right"/>
 
 ### Projects
 
