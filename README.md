@@ -6,9 +6,18 @@ I'm 28, a full-stack developer from Brazil 🇧🇷. I started coding at 14 and 
 
 ### Projects
 
+<p align="center">
+  <a href="https://rabisco.app"><img src="./assets/projects/rabisco.png" alt="Rabisco" width="19%"/></a>
+  <a href="https://listinha.top"><img src="./assets/projects/listinha.png" alt="Listinha" width="19%"/></a>
+  <a href="https://mercados.bondjuros.com"><img src="./assets/projects/market.png" alt="bondjuros markets" width="19%"/></a>
+  <a href="https://bondjuros.com"><img src="./assets/projects/bondjuros.png" alt="bondjuros" width="19%"/></a>
+  <a href="https://onne.in"><img src="./assets/projects/onne.png" alt="onne.in" width="19%"/></a>
+</p>
+
 - **[Rabisco](https://rabisco.app)**: online booking and schedule app for service providers (iOS and Android)
-- **[bondjuros](https://bondjuros.com)**: fixed-income simulator and investment wallet, with income tax and IOF
 - **[Listinha](https://listinha.top)**: shopping list with automatic totals and real-time sharing
+- **[bondjuros markets](https://mercados.bondjuros.com)**: B3 stock radar with daily prices, dividends and the Barsi method
+- **[bondjuros](https://bondjuros.com)**: fixed-income simulator and investment wallet, with income tax and IOF
 - **[onne.in](https://onne.in)**: collaborative browser pool for the Bitcoin Puzzle #71
 
 ### Stack
