@@ -32,6 +32,7 @@ Tenho 28 anos e sou desenvolvedor full-stack do Brasil 🇧🇷. Comecei a progr
       <p><img src="https://cdn.simpleicons.org/nextdotjs/8b949e" alt="Next.js" title="Next.js" height="20"/> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" alt="React" title="React" height="20"/> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="TypeScript" title="TypeScript" height="20"/> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/tailwindcss/tailwindcss-original.svg" alt="Tailwind CSS" title="Tailwind CSS" height="20"/> <img src="https://cdn.simpleicons.org/reactquery" alt="TanStack Query" title="TanStack Query" height="20"/> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cloudflare/cloudflare-original.svg" alt="Cloudflare Workers and R2" title="Cloudflare Workers and R2" height="20"/> <img src="https://cdn.simpleicons.org/vercel/8b949e" alt="Vercel" title="Vercel" height="20"/></p>
     </td>
   </tr>
+  <tr></tr>
   <tr>
     <td width="33%" valign="top">
       <a href="https://bondjuros.com"><img src="./assets/projects/bondjuros.png" alt="bondjuros on a laptop" width="100%"/></a>
