@@ -70,6 +70,3 @@ Tenho 28 anos e sou desenvolvedor full-stack do Brasil 🇧🇷. Comecei a progr
   <img src="https://cdn.simpleicons.org/vercel/8b949e" alt="Vercel" title="Vercel" width="36" height="36"/>
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" alt="Docker" title="Docker" width="36" height="36"/>
 </p>
-
-## Reach out 👇
-[![Linkedin Badge](https://img.shields.io/badge/linkedin-Franklys_Guimar%C3%A3es-2021?style=flat-square&logo=Linkedin&logoColor=white&link=https://www.linkedin.com/in/franklysg/)](https://www.linkedin.com/in/franklysg/) [![Instagram Badge](https://img.shields.io/badge/instagram-franklysg-2021?style=flat-square&logo=Instagram&logoColor=white&link=https://www.instagram.com/franklysg/)](https://www.instagram.com/franklysg/)
